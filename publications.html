@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications · URB.N — University of Florida</title>
+  <meta name="description" content="Publications by URB.N researchers at the University of Florida.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Crect x='14' y='14' width='16' height='16' fill='%23e8c832'/%3E%3Crect x='34' y='14' width='16' height='16' fill='%23f0ede8'/%3E%3Crect x='14' y='34' width='16' height='16' fill='%23f0ede8'/%3E%3Crect x='34' y='34' width='16' height='16' fill='%23f0ede8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="publications">
+<main id="main">
+
+  <header class="page-hero">
+    <div class="page-hero-art" data-fg="publications-hero" aria-hidden="true"></div>
+    <div class="container">
+      <span class="eyebrow">Publications</span>
+      <h1>Papers, reports &amp; talks.</h1>
+      <p class="lead">Peer-reviewed articles, conference papers, reports and presentations from URB.N researchers. Search or filter the list below.</p>
+    </div>
+  </header>
+
+  <!-- PUBLICATIONS — edit the list in js/data.js -->
+  <section class="section">
+    <div class="container">
+      <form class="filters filters--form" role="search" aria-label="Filter publications" onsubmit="return false">
+        <div class="filter-field">
+          <label for="pub-search">Search</label>
+          <input id="pub-search" type="search" placeholder="Title, author, venue…">
+        </div>
+        <div class="filter-field">
+          <label for="pub-year">Year</label>
+          <select id="pub-year"><option value="">All years</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="pub-type">Type</label>
+          <select id="pub-type"><option value="">All types</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="pub-theme">Theme</label>
+          <select id="pub-theme"><option value="">All themes</option></select>
+        </div>
+      </form>
+      <p class="result-count" id="pub-count" aria-live="polite"></p>
+      <div id="pub-list"></div>
+    </div>
+  </section>
+
+</main>
+<noscript><p style="padding:2rem;text-align:center">This site needs JavaScript turned on to show its menu and content.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

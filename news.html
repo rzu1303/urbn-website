@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News &amp; Events · URB.N — University of Florida</title>
+  <meta name="description" content="News, events and announcements from URB.N at the University of Florida.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Crect x='14' y='14' width='16' height='16' fill='%23e8c832'/%3E%3Crect x='34' y='14' width='16' height='16' fill='%23f0ede8'/%3E%3Crect x='14' y='34' width='16' height='16' fill='%23f0ede8'/%3E%3Crect x='34' y='34' width='16' height='16' fill='%23f0ede8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="news">
+<main id="main">
+
+  <header class="page-hero">
+    <div class="page-hero-art" data-fg="news-hero" aria-hidden="true"></div>
+    <div class="container">
+      <span class="eyebrow">News &amp; events</span>
+      <h1>What's happening.</h1>
+      <p class="lead">Announcements, talks, workshops, awards and new publications from the lab.</p>
+    </div>
+  </header>
+
+  <!-- NEWS — edit the list in js/data.js -->
+  <section class="section">
+    <div class="container">
+      <div class="filters" id="news-filters" role="group" aria-label="Filter news by category"></div>
+      <ul class="news-list" id="news-list"></ul>
+    </div>
+  </section>
+
+</main>
+<noscript><p style="padding:2rem;text-align:center">This site needs JavaScript turned on to show its menu and content.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

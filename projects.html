@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects · URB.N — University of Florida</title>
+  <meta name="description" content="Research projects at URB.N, the Nexus for Urbanism & Urban Design at the University of Florida.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Crect x='14' y='14' width='16' height='16' fill='%23e8c832'/%3E%3Crect x='34' y='14' width='16' height='16' fill='%23f0ede8'/%3E%3Crect x='14' y='34' width='16' height='16' fill='%23f0ede8'/%3E%3Crect x='34' y='34' width='16' height='16' fill='%23f0ede8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="projects">
+<main id="main">
+
+  <header class="page-hero">
+    <div class="page-hero-art" data-fg="projects-hero" aria-hidden="true"></div>
+    <div class="container">
+      <span class="eyebrow">Projects</span>
+      <h1>Research in real places.</h1>
+      <p class="lead">Our projects work with real communities, classrooms and cities as the field for building and testing knowledge. Select a project to read more.</p>
+    </div>
+  </header>
+
+  <!-- PROJECTS — edit the list in js/data.js -->
+  <section class="section">
+    <div class="container">
+      <div class="filters" id="project-filters" role="group" aria-label="Filter projects by theme"></div>
+      <p class="result-count" id="project-count" aria-live="polite"></p>
+      <div class="card-grid" id="project-grid"></div>
+    </div>
+  </section>
+
+</main>
+<noscript><p style="padding:2rem;text-align:center">This site needs JavaScript turned on to show its menu and content.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
